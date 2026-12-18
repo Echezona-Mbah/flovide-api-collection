@@ -1,0 +1,291 @@
+[16-May-2026 13:18:01 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/euvideco/public_html/flovide.com/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 378
+[16-May-2026 13:18:50 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/euvideco/public_html/flovide.com/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 378
+[16-May-2026 13:21:10 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/euvideco/public_html/flovide.com/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 48
+[16-May-2026 17:33:45 UTC] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/euvideco/public_html/flovide.com/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 48
+[13-Jun-2026 16:13:30 UTC] PHP Warning:  include(/home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Support/DefaultProviders.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/vendor/composer/ClassLoader.php on line 576
+[13-Jun-2026 16:13:30 UTC] PHP Warning:  include(): Failed opening '/home/euvideco/public_html/flovide.com/vendor/composer/../laravel/framework/src/Illuminate/Support/DefaultProviders.php' for inclusion (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/vendor/composer/ClassLoader.php on line 576
+[13-Jun-2026 16:13:30 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/euvideco/public_html/flovide.com/public/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[13-Jun-2026 16:13:32 UTC] PHP Fatal error:  Trait "Illuminate\View\Concerns\ManagesLayouts" not found in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/View/Factory.php on line 14
+[13-Jun-2026 16:15:09 UTC] PHP Fatal error:  Uncaught RuntimeException: A facade root has not been set. in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:360
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/RegisterErrorViewPaths.php(17): Illuminate\Support\Facades\Facade::__callStatic()
+#1 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(947): Illuminate\Foundation\Exceptions\RegisterErrorViewPaths->__invoke()
+#2 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(922): Illuminate\Foundation\Exceptions\Handler->registerErrorViewPaths()
+#3 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(847): Illuminate\Foundation\Exceptions\Handler->renderHttpException()
+#4 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(738): Illuminate\Foundation\Exceptions\Handler->prepareResponse()
+#5 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(626): Illuminate\Foundation\Exceptions\Handler->renderExceptionResponse()
+#6 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(574): Illuminate\Foundation\Exceptions\Handler->render()
+#7 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(148): Illuminate\Foundation\Http\Kernel->renderException()
+#8 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#9 /home/euvideco/public_html/flovide.com/public/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#10 {main}
+  thrown in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php on line 360
+[24-Jul-2026 23:05:58 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:05:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:06 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:18 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:27 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:33 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:06:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:16 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:18 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:26 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:49 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:56 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:07:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:08:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:08:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:09:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:09:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:51 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:55 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:10:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:11:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:11:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:12:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:12:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:13:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:13:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:14:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:14:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:15:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:15:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:16:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:16:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:16:16 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:16:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:26 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:28 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:30 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:33 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:39 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:17:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:18:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:18:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:19:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:19:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:11 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:17 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:20 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:42 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:20:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:21:02 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[24-Jul-2026 23:21:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/public/../vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/public/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/euvideco/public_html/flovide.com/public/index.php on line 14
+[01-Sep-2026 17:35:01 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/vendor/composer/../thecodingmachine/safe/lib/special_cases.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php on line 41
+[01-Sep-2026 17:35:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/vendor/composer/../thecodingmachine/safe/lib/special_cases.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/euvideco/public_html/flovide.com/vendor/autoload.php(25): ComposerAutoloaderInit85c1d2065f70e38b0d6bf66559fb13c5::getLoader()
+#2 /home/euvideco/public_html/flovide.com/public/index.php(14): require('/home/euvideco/...')
+#3 {main}
+  thrown in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php on line 41
+[24-Sep-2026 15:30:19 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/euvideco/public_html/flovide.com/app/Http/Controllers/Blaaiz/BlaaizWebhookController.php on line 444
+[24-Sep-2026 15:30:31 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/euvideco/public_html/flovide.com/app/Http/Controllers/Blaaiz/BlaaizWebhookController.php on line 444
+[24-Sep-2026 15:30:56 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/euvideco/public_html/flovide.com/app/Http/Controllers/Blaaiz/BlaaizWebhookController.php on line 444
+[24-Sep-2026 15:35:54 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/euvideco/public_html/flovide.com/app/Http/Controllers/Blaaiz/BlaaizWebhookController.php on line 8
+[24-Sep-2026 15:36:22 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/euvideco/public_html/flovide.com/app/Http/Controllers/Blaaiz/BlaaizWebhookController.php on line 8
+[13-Nov-2026 14:16:18 UTC] PHP Warning:  require(/home/euvideco/public_html/flovide.com/vendor/composer/platform_check.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php on line 25
+[13-Nov-2026 14:16:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/euvideco/public_html/flovide.com/vendor/composer/platform_check.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php:25
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/autoload.php(25): ComposerAutoloaderInit85c1d2065f70e38b0d6bf66559fb13c5::getLoader()
+#1 /home/euvideco/public_html/flovide.com/public/index.php(14): require('/home/euvideco/...')
+#2 {main}
+  thrown in /home/euvideco/public_html/flovide.com/vendor/composer/autoload_real.php on line 25
+[13-Nov-2026 14:17:53 UTC] PHP Warning:  include(/home/euvideco/public_html/flovide.com/vendor/vlucas/phpdotenv/src/Repository/Adapter/MultiReader.php): Failed to open stream: No such file or directory in /home/euvideco/public_html/flovide.com/vendor/composer/ClassLoader.php on line 576
+[13-Nov-2026 14:17:53 UTC] PHP Warning:  include(): Failed opening '/home/euvideco/public_html/flovide.com/vendor/composer/../vlucas/phpdotenv/src/Repository/Adapter/MultiReader.php' for inclusion (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/euvideco/public_html/flovide.com/vendor/composer/ClassLoader.php on line 576
+[13-Nov-2026 14:17:53 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "config" does not exist in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php:1161
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(1161): ReflectionClass->__construct()
+#1 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#2 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#3 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#4 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#5 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#6 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(575): Illuminate\Container\Container->offsetGet()
+#7 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(629): Illuminate\Log\LogManager->getDefaultDriver()
+#8 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(125): Illuminate\Log\LogManager->parseDriver()
+#9 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(703): Illuminate\Log\LogManager->driver()
+#10 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(402): Illuminate\Log\LogManager->error()
+#11 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(365): Illuminate\Foundation\Exceptions\Handler->reportThrowable()
+#12 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(562): Illuminate\Foundation\Exceptions\Handler->report()
+#13 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(146): Illuminate\Foundation\Http\Kernel->reportException()
+#14 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#15 /home/euvideco/public_html/flovide.com/public/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#16 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [config] does not exist. in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php:1163
+Stack trace:
+#0 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(972): Illuminate\Container\Container->build()
+#1 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1078): Illuminate\Container\Container->resolve()
+#2 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(903): Illuminate\Foundation\Application->resolve()
+#3 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1058): Illuminate\Container\Container->make()
+#4 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php(1856): Illuminate\Foundation\Application->make()
+#5 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(575): Illuminate\Container\Container->offsetGet()
+#6 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(629): Illuminate\Log\LogManager->getDefaultDriver()
+#7 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(125): Illuminate\Log\LogManager->parseDriver()
+#8 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(703): Illuminate\Log\LogManager->driver()
+#9 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(402): Illuminate\Log\LogManager->error()
+#10 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(365): Illuminate\Foundation\Exceptions\Handler->reportThrowable()
+#11 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(562): Illuminate\Foundation\Exceptions\Handler->report()
+#12 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(146): Illuminate\Foundation\Http\Kernel->reportException()
+#13 /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\Foundation\Http\Kernel->handle()
+#14 /home/euvideco/public_html/flovide.com/public/index.php(20): Illuminate\Foundation\Application->handleRequest()
+#15 {main}
+  thrown in /home/euvideco/public_html/flovide.com/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 1163
